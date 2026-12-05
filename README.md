@@ -36,3 +36,9 @@ Android-приложение, которое поднимает локальны
 Текущая версия: **1.2.0** (versionCode 4).
 
 История изменений доступна в приложении: «Настройки» → «История обновлений».
+
+## Лицензия
+
+Разработка Android-приложения: **© 2026 elowerspec**. Приложение распространяется под лицензией **GNU General Public License v3.0 (GPLv3)** — полный текст в файле [LICENSE](LICENSE).
+
+Этот проект является форком [tg-ws-proxy-android](https://github.com/amurcanov/tg-ws-proxy-android). Оригинальный код [tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy) от Flowseal распространяется под лицензией **MIT**.
